@@ -4,7 +4,7 @@
 
 # Lurkr
 
-**Always watching, never blinking — the intelligence team that never sleeps.**
+Competitor research for web and Android
 
 <p>
   <img src="https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white" alt="Vite" />
@@ -23,6 +23,14 @@ Lurkr is a multi-agent market intelligence tool. You describe **your own** start
 Lurkr finds the real competitors in that space, gathers live data on them, and a team of AI
 agents turns it into a personalized brief — the single biggest **threat** and **opportunity**
 for your product, each with a recommended action.
+
+## Try one research cycle
+
+Start with a product you know well. Describe its audience and the problem it solves, then check whether the suggested competitors serve that same audience. Follow one recommendation back to the evidence before acting on it.
+
+- [Local setup](#getting-started-local-dev) covers the configuration needed to run a first brief.
+- [Architecture](ARCHITECTURE.md) explains how the components fit together.
+- [Accounts and daily refresh](#accounts-persistence--daily-refresh) covers what persists between runs.
 
 ## How it works
 
